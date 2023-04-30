@@ -1,0 +1,1 @@
+This is a special page with instructions about "HOW-TO" use our application!
