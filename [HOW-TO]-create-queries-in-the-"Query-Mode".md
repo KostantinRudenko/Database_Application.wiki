@@ -1,0 +1,20 @@
+In short, this is a page, which describes an infromation about "HOW-TO" create and execute queries in the 'Query Mode'.
+
+The picture about main panel is displayed below:
+
+![image](https://user-images.githubusercontent.com/55056139/235347497-6d46cb17-d99e-4214-a684-cfb8a751a7a8.png)
+
+If you want to execute "Query Mode", click on the "Query Mode" button below.
+
+After that, "Query Mode" menu is displayed below:
+
+![image](https://user-images.githubusercontent.com/55056139/235348147-fcfa4437-9d97-4221-8642-f1e87de3259c.png)
+
+Query Mode - is a special mode for the advanced users, which have understanding about SQL and Database working.
+
+We have the next parameters:
+* File name - is a name of your database. You have to write ONLY database name. If database was not created, that database file should be created automatically (Example: test.db).
+* Query field - is a field, where user is writing SQL Query. 
+* Send! - button, which execute the query.
+
+
