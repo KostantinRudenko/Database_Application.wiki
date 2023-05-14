@@ -1,4 +1,4 @@
-To instal python libraries needs open Start Menu -> Official - Windows -> Command Line.
+To install python libraries needs open Start Menu -> Official - Windows -> Command Line.
 
 ![Command Line](https://github.com/Sralker731/Database_Application/assets/117825969/93467fad-709b-4d8f-94f9-40716c60376b)
 
