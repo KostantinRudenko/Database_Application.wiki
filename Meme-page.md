@@ -4,4 +4,5 @@ Our project in a nutshell
 
 Eng:
 Will Smith: Can AI write effective SQL query?
+
 AI: What about you?
