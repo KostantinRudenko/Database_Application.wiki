@@ -7,3 +7,6 @@ Important! Colors:
 
 * Green - positive tests
 * Red - negative tests
+
+### P.S.
+Plese, don't change the file. It's important for the project.
