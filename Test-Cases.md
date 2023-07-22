@@ -1,11 +1,26 @@
 # Description
-This is page, that has link with test-cases in an excel-table.
-# Link
+This is page, that has link with test-cases in an excel-table. I recommend to read the rules to understand test-cases and reproduce bugs right.
+## Link
 To see the table click [here](https://1drv.ms/x/s!Aj3Nr6adnrTDfL_qvH89OUtn6bw?e=eg6wL4).
 Important! Colors:
 
 * Green - positive tests
 * Red - negative tests
+## Rules
+There are rules about writing database names, queries and ect.
+### Databanse names
+Please, do not write database names with any incorect values. All incorect values for this moment:
+! @ # $ % ^ & * ( ) / - + * : ; ~ ? . < > , \ | [ ] } { " `
 
-### P.S.
+In short all the writing marks without underscore.
+### Queries
+The queries should be correct. Else the result of bug reproduce will not right. In the examples mark **/** uses like word _or_.
+In the test-cases will be said what needs to do for reproducing the bug.
+For example: _create table and insert into it some datas_ or _select some datas from the new(or last) database_.
+
+Examples of the lightest queries to...
+* create table: _CREATE TABLE table_name(column_name datatype, column_name datatype, ...);_
+* insert datas: _INSERT INTO table_name(column_name, column_name, ...) VALUES (value, "value", ...), (value, "value", ...), (value, "value", ...), ..._
+* select datas: _SELECT */column_name/column_name, column_name, ... FROM table_name_(it isn't important but uses like a filter for datas of the table: _WHERE column_name =/>/< number/"word"/... AND/OR ..._)
+## P.S.
 Please, do not change the file. It is important for the project.
