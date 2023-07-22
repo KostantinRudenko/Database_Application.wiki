@@ -14,7 +14,7 @@ Please, do not write database names with any incorect values. All incorect value
 
 In short all the writing marks without underscore.
 ### Queries
-The queries should be correct. Else the result of bug reproduce will not right. In the examples mark **/** uses like word _or_.
+The queries should be correct. Else the result of bug reproduce will not right. In the examples mark **/** uses like word **or**.
 In the test-cases will be said what needs to do for reproducing the bug.
 For example: _create table and insert into it some datas_ or _select some datas from the new(or last) database_.
 
