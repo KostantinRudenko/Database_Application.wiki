@@ -24,6 +24,5 @@ We have the next parameters:
 * If database was not created, that database file should be created automatically (Example: test.db).
 * After database creation, you can connect to the database file, using the same name of the database file. Just write the database name in the File name field
 * DO NOT use the full name of the database name with the .db format. You have to write ONLY the database name
-* If you are using SELECT statement, all data will be saved in the save.txt file
 * DO NOT use '*' value in your query. Use 'ALL' value (Example: SELECT ALL FROM TABLE).
 * If you are using SELECT queries, data will be saved to the save.txt file. In case, when your save.txt file is exist, app will offer to rewrite your changes in the save.txt file
