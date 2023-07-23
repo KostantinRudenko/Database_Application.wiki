@@ -8,7 +8,7 @@ Important! Colors:
 * Red - negative tests
 ## Rules
 There are rules about writing database names, queries and ect.
-### Databanse names
+### Database names
 Please, do not write database names with any incorect values. All incorect values for this moment:
 ! @ # $ % ^ & * ( ) / - + * : ; ~ ? . < > , \ | [ ] } { " `
 
