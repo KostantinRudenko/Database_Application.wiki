@@ -12,7 +12,9 @@ There are rules about writing database names, queries and ect.
 Please, do not write database names with any incorect values. All incorect values for this moment:
 ! @ # $ % ^ & * ( ) / - + * : ; ~ ? . < > , \ | [ ] } { " `
 
-In short all the writing marks without underscore.
+In short, incorect values are all the writing marks without underscore.
+### Table names
+The table names must be written with using letters, numbers and underscores. 
 ### Queries
 The queries should be correct. Else the result of bug reproduce will not right. In the examples mark **/** uses like word **or**.
 In the test-cases will be said what needs to do for reproducing the bug.
