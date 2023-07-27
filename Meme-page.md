@@ -13,3 +13,7 @@ Eng:
 STACKOVERFLOW: Offline for 10 minutes
 
 All programmers:
+
+![photo_2023-07-27_16-17-18](https://github.com/Sralker731/Database_Application/assets/117825969/60a4b063-fd8a-48de-81d5-737a5769d201)
+
+Function save_txt_file file in a nutshell
