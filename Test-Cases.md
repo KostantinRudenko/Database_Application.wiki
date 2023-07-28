@@ -13,6 +13,7 @@ Please, do not write database names with any incorect values. All incorect value
 ! @ # $ % ^ & * ( ) / - + * : ; ~ ? . < > , \ | [ ] } { " `
 
 In short, incorect values are all the writing marks without underscore.
+Database name can be endless about lenght.
 ### Table names
 The table names must be written with using letters, numbers and underscores. 
 ### Queries
