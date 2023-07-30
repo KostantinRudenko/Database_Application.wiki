@@ -21,9 +21,9 @@ The queries should be correct. Else the result of bug reproduce will not right. 
 In the test-cases will be said what needs to do for reproducing the bug.
 For example: _create table and insert into it some datas_ or _select some datas from the new(or last) database_.
 
-Examples of the lightest queries to...
-* create table: _CREATE TABLE table_name(column_name datatype, column_name datatype, ...);_
-* insert datas: _INSERT INTO table_name(column_name, column_name, ...) VALUES (value, "value", ...), (value, "value", ...), (value, "value", ...), ..._
-* select datas: _SELECT */column_name/column_name, column_name, ... FROM table_name_(it isn't important but uses like a filter for datas of the table: _WHERE column_name =/>/< number/"word"/... AND/OR ..._)
+Examples of the lightest queries:
+* [Create Table](https://www.sqlite.org/lang_createtable.html): _CREATE TABLE table_name(column_name datatype, column_name datatype, ...);_ 
+* [Insert Datas](https://www.sqlite.org/lang_insert.html): _INSERT INTO table_name(column_name, column_name, ...) VALUES (value, "value", ...), (value, "value", ...), (value, "value", ...), ..._
+* [Select Datas](https://www.sqlite.org/lang_select.html): _SELECT */column_name/column_name, column_name, ... FROM table_name_(it isn't important but uses like a filter for datas of the table: _WHERE column_name =/>/< number/"word"/... AND/OR ..._)
 ## P.S.
 Please, do not change the file. It is important for the project.
