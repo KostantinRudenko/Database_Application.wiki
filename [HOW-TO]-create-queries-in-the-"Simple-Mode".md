@@ -9,11 +9,11 @@ If you want to execute "Simple Mode" click on the "Simple Mode" button.
 
 After that, "Simple Mode" menu is displayed below:
 
-![image](https://github.com/Sralker731/Database_Application/assets/117825969/eea5bfa6-7bf1-4cc2-b3d3-04bd6fffd21c)
+![image](https://github.com/Sralker731/Database_Application/assets/117825969/ad791952-75a6-4584-b8e9-da3c4d291891)
 
 ## Functionality
 The menu contains the next parameters:
-- Database name - name of your database
+- Database name - name of your database.
 - Table names - the list of your tables. App will create a tables with ID column as default;
 
 ## Features
