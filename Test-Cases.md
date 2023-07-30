@@ -6,8 +6,8 @@ Important! Colors:
 
 * Green - positive tests
 * Red - negative tests
-## Rules
-There are rules about writing database names, queries and ect.
+## Rules and Examples
+These are rules about writing database names, queries and ect.
 ### Database names
 Please, do not write database names with any incorect values. All incorect values for this moment:
 ! @ # $ % ^ & * ( ) / - + * : ; ~ ? . < > , \ | [ ] } { " `
