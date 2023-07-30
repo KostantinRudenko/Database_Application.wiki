@@ -5,7 +5,7 @@ In short, "Save query" mode helps user to save the query in the text file.
 
 Mode is displayed "Query Mode" and "Simple Mode". Example is shown below:
 
-![image](https://github.com/Sralker731/Database_Application/assets/55056139/0d322472-9b37-4761-9090-ac364c1320d9)
+![image](https://github.com/Sralker731/Database_Application/assets/117825969/7b05fa33-b55b-42f3-8908-3313b2236da3)
 
 ## Features
 - If file does not exist, then query will be saved as QUERIES_0.txt
