@@ -11,3 +11,5 @@ _Test cases_ - is page with link to exel-table with test cases and rules(they wr
 _Meme page_ - is page with some funny pictures about our project, functions or work day.
 
 All pages are in the right part of the screen.
+
+![image](https://github.com/Sralker731/Database_Application/assets/117825969/44e7153a-8b20-4305-96f7-87c320f76e83)
