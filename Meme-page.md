@@ -23,6 +23,6 @@ Every our work day in a nutshell.
 
 #4
 
-Our end of the project in a nutshell.(This meme isn't about our project)
+Our end of the project in a nutshell.(Database Application project is working much better than meme tells.)
 
 ![photo_2023-07-29_22-46-20](https://github.com/Sralker731/Database_Application/assets/117825969/fa755711-2c40-4aa6-bed0-41254553f2b8)
