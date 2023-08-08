@@ -23,7 +23,8 @@ For example: _create table and insert into it some datas_ or _select some datas 
 
 Examples of the lightest queries:
 * [Create Table](https://www.sqlite.org/lang_createtable.html): _CREATE TABLE table_name(column_name datatype, column_name datatype, ...);_ 
-* [Insert Datas](https://www.sqlite.org/lang_insert.html): _INSERT INTO table_name(column_name, column_name, ...) VALUES (value, "value", ...), (value, "value", ...), (value, "value", ...), ..._
-* [Select Datas](https://www.sqlite.org/lang_select.html): _SELECT */column_name/column_name, column_name, ... FROM table_name_(it isn't important but uses like a filter for datas of the table: _WHERE column_name =/>/< number/"word"/... AND/OR ..._)
+* [Insert Datas](https://www.sqlite.org/lang_insert.html): _INSERT INTO table_name(column_name, column_name, ...) VALUES (value, "value", ...), (value, "value", ...), (value, "value", ...), ..._;
+* [Select Datas](https://www.sqlite.org/lang_select.html): _SELECT */column_name/column_name, column_name, ... FROM table_name_(it isn't important but uses like a filter for datas of the table: _WHERE column_name =/>/< number/"word"/... AND/OR ..._);
+* [Drop Table](https://www.sqlite.org/lang_droptable.html): _DROP TABLE table_name_;
 ## P.S.
-Please, do not change the file. It is important for the project.
+Please, do not change the exel-file. It is important for the project.
